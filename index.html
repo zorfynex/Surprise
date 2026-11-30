@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fff7ef" />
+  <title>Happy Birthday, Asmae!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#402c3c;--pink:#f5a8b8;--rose:#d95e7d;--cream:#fff7ef;--peach:#ffd4b8;--lilac:#d8c7f2;--yellow:#ffe38b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+    .hero{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;padding:5rem 1.5rem 4rem;background:radial-gradient(ellipse at 50% 30%,#fffdf8 0%,#fff7ef 54%,#ffe7e0 100%);overflow:hidden}
+    .hero:before,.hero:after{content:'✦';position:absolute;color:#e8a6b2;opacity:.58;font-size:3rem;animation:twinkle 3s infinite alternate}.hero:before{left:12%;top:22%}.hero:after{right:13%;top:34%;font-size:2rem;animation-delay:1s}
+    .tag{display:inline-block;padding:.55rem 1rem;border:1px solid #ecc9c8;border-radius:99px;background:#fff9f4;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:#9f6376;font-weight:700}
+    h1,h2{font-family:'Playfair Display',serif} h1{font-size:clamp(3.4rem,9vw,7.8rem);line-height:.98;margin:1.2rem 0;color:#633d57;letter-spacing:-.045em} h1 span{display:block;color:var(--rose);font-style:italic}
+    .intro{font-size:clamp(1rem,2vw,1.2rem);line-height:1.7;max-width:550px;margin:1.3rem auto 2rem;color:#765e70}
+    .cta{border:0;border-radius:99px;padding:1rem 1.55rem;background:#d95e7d;color:white;font:700 1rem 'DM Sans',sans-serif;box-shadow:0 8px 20px #d95e7d44;cursor:pointer;transition:.2s transform,.2s box-shadow}.cta:hover{transform:translateY(-3px);box-shadow:0 12px 25px #d95e7d55}
+    .cake{font-size:4rem;display:block;margin-bottom:.2rem;filter:drop-shadow(0 7px 8px #e5a1a044);animation:bob 2.4s ease-in-out infinite}
+    .float{position:absolute;font-size:2.2rem;animation:bob 3s ease-in-out infinite}.f1{left:18%;bottom:17%}.f2{right:19%;bottom:13%;animation-delay:.8s}.f3{left:26%;top:42%;font-size:1.3rem;animation-delay:1.4s}
+    .sparkle{position:absolute;pointer-events:none;color:#d17c96;font-size:1.1rem;animation:sparkleFloat 5s ease-in-out infinite;opacity:.75}.s1{top:15%;right:28%}.s2{top:59%;left:14%;animation-delay:1.8s}.s3{top:69%;right:11%;animation-delay:3s}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}
+    .step[hidden]{display:none!important}.step{animation:stepIn .65s cubic-bezier(.2,.8,.2,1) both}.continue{display:block;margin:2rem auto 0}.continue[hidden]{display:none!important}
+    .cta,.gift button{position:relative;overflow:hidden}.cta:after{content:'';position:absolute;top:-30%;left:-50%;height:160%;width:28%;background:#ffffff55;transform:rotate(22deg);transition:left .55s}.cta:hover:after{left:130%}
+    .cake{cursor:pointer;transition:transform .25s}.cake:hover{transform:scale(1.12) rotate(-7deg)}
+    .tap-hint{font-size:.82rem;color:#a78599;margin:.45rem 0 0}
+    section{padding:6rem 1.5rem}.section-inner{max-width:950px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700;color:#c16b81;text-align:center}h2{text-align:center;font-size:clamp(2.3rem,5vw,4rem);margin:.55rem 0 1rem;color:#633d57}.sub{text-align:center;max-width:580px;line-height:1.7;margin:0 auto 3rem;color:#806b7c}
+    .love{background:#fffdf9}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.card{padding:1.6rem 1.5rem 1.8rem;border-radius:22px;background:#fff3ed;border:1px solid #f4dfd8;transform:rotate(-1deg);box-shadow:0 10px 30px #623d570b}.card:nth-child(2){background:#f6f0ff;transform:rotate(1deg)}.card:nth-child(3){background:#fff8dc;transform:rotate(-.5deg)}.card .emoji{font-size:2rem}.card h3{font:700 1.15rem 'Playfair Display',serif;margin:.9rem 0 .45rem}.card p{margin:0;color:#806b7c;line-height:1.65;font-size:.95rem}
+    .note-wrap{background:#f8e7ed}.note{max-width:720px;margin:auto;padding:clamp(1.5rem,5vw,3.5rem);background:#fffaf7;border-radius:8px;box-shadow:0 18px 45px #743d5b16;position:relative}.note:before{content:'♡';position:absolute;right:1.6rem;top:1rem;color:#e7a0b0;font-size:2rem}.note p{font:clamp(1.05rem,2vw,1.22rem)/1.9 'Playfair Display',serif;color:#684c60}.sign{font:italic 1rem 'DM Sans',sans-serif!important;text-align:right;color:#bc617a!important;margin:1.5rem 0 0!important}
+    .wish{text-align:center;background:linear-gradient(150deg,#fff7ef,#ffebdc)}.wish-box{max-width:700px;margin:auto;padding:3rem 1.5rem;border:1px dashed #d994a5;border-radius:28px;background:#fff9f5}.wish-box p{line-height:1.7;color:#806b7c}.wish-btn{margin-top:.5rem}.wish-message{min-height:2rem;font:italic 1.2rem 'Playfair Display',serif;color:#a44969;margin:1.2rem 0 0}
+    .gift{padding:4.5rem 1.5rem;background:#fffdf9;text-align:center}.gift button{border:1px solid #e9bfd0;background:#fff1f5;color:#9d4c6c;border-radius:99px;padding:.9rem 1.35rem;font:700 1rem 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 7px 18px #9d4c6c12;transition:.2s}.gift button:hover{transform:translateY(-2px);background:#ffe8ef}.gift-photo{display:none;max-width:min(560px,100%);margin:1.5rem auto 0;padding:1rem;background:#fff;border-radius:18px;box-shadow:0 12px 35px #623d5718}.gift-photo.open{display:block;animation:appear .3s ease-out}.gift-photo img{display:block;width:100%;height:auto;max-height:65vh;object-fit:contain;border-radius:12px}.gift-photo p{margin:.8rem 0 .1rem;color:#806b7c;font-style:italic}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .leo-showcase{display:grid;grid-template-columns:minmax(90px,1fr) minmax(240px,360px) minmax(90px,1fr);gap:clamp(.4rem,3vw,2rem);align-items:center;max-width:850px;margin:1.5rem auto 0}.leo-dancer{width:min(100%,180px);height:auto;justify-self:center;mix-blend-mode:multiply}.leo-dancer.left{transform:scaleX(-1)}.gift-photo{margin:0;width:100%}.meowday{margin:1.6rem 0 0;color:#b04e71;font:italic 700 clamp(2rem,5vw,3.4rem) 'Playfair Display',serif;text-shadow:0 4px 18px #d95e7d22}.meowday-note{margin:.45rem 0 0;color:#806b7c;font:italic 1rem 'DM Sans',sans-serif}
+    footer{text-align:center;padding:1.8rem;color:#a58a9d;font-size:.85rem}.confetti{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:fall linear forwards}
+    @keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}@keyframes twinkle{to{transform:scale(1.2) rotate(20deg);opacity:1}}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}@keyframes sparkleFloat{0%,100%{transform:translateY(0) scale(.8) rotate(0);opacity:.35}50%{transform:translateY(-18px) scale(1.2) rotate(22deg);opacity:1}}@keyframes stepIn{from{opacity:0;transform:translateY(24px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+    @media(max-width:650px){.cards{grid-template-columns:1fr}.card{transform:none!important}.f1{left:8%;bottom:9%}.f2{right:8%;bottom:8%}.float{font-size:1.7rem}.hero:before{left:7%;top:17%}.hero:after{right:8%;top:27%}section{padding:4.5rem 1.2rem}.leo-showcase{grid-template-columns:54px minmax(0,1fr) 54px;gap:.35rem}.leo-dancer{width:54px}.gift-photo{padding:.55rem}}
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <span class="float f1">🎈</span><span class="float f2">🌷</span><span class="float f3">✨</span><span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span>
+      <div>
+        <span class="cake">🎂</span>
+        <div class="tag">A little page just for you</div>
+        <h1>Happy birthday,<span>Asmae!</span></h1>
+        <p class="intro">Today is all about celebrating the wonderful, funny, kind person you are. I’m so lucky I get to call you my sister. 💕</p>
+        <button class="cta" id="startButton">Open your birthday surprise ↓</button>
+        <p class="tap-hint">Psst… tap the cake 🎂</p>
+      </div>
+    </header>
+    <section class="note-wrap step" id="note" hidden>
+      <div class="note">
+        <div class="eyebrow" style="text-align:left">A birthday note</div>
+        <p>Dear Asmae,<br><br>Happy birthday to the best sister I could ever ask for. Thank you for all the laughs, the little moments, and for always being you. I hope this next year brings you exciting adventures, cozy days, big dreams come true, and all the love you give to everyone else coming right back to you.<br><br>Here’s to celebrating you today and cheering you on every day. You deserve the very best of everything. I love you so much!</p>
+        <p class="sign">Your favorite sibling (obviously) 💌</p>
+      </div>
+      <button class="cta continue" data-next="wish">Keep going →</button>
+    </section>
+    <section class="wish step" id="wish" hidden>
+      <div class="wish-box">
+        <div class="eyebrow">Make a birthday wish</div><h2>Ready? 🎀</h2>
+        <p>Close your eyes, think of something wonderful, and tap the button when you’re ready.</p>
+        <button class="cta wish-btn" id="wishButton">✨ I made a wish!</button>
+        <div class="wish-message" id="wishMessage" aria-live="polite"></div>
+        <button class="cta continue" id="wishNext" hidden data-next="leo">One last surprise →</button>
+      </div>
+    </section>
+    <section class="gift step" id="leo" aria-label="A gift from Leo" hidden>
+      <div class="eyebrow">A special surprise</div>
+      <h2>From Leo 🐾</h2>
+      <button id="leoButton" aria-expanded="true" aria-controls="leoGift">🎁 Leo’s birthday gift</button>
+      <div class="leo-showcase">
+        <video class="leo-dancer left" src="leo-birthday-cat.mp4" autoplay loop muted playsinline aria-label="A little dancing birthday cat"></video>
+        <div class="gift-photo open" id="leoGift" aria-live="polite">
+          <img id="leoPhoto" src="leo-photo.jpeg" alt="Leo the cat sending a happy meowday birthday wish" />
+          <p>A little birthday love from Leo 💛</p>
+        </div>
+        <video class="leo-dancer" src="leo-birthday-cat.mp4" autoplay loop muted playsinline aria-label="A little dancing birthday cat"></video>
+      </div>
+      <h3 class="meowday">Happy Meowday, Asmae! 🎂</h3>
+      <p class="meowday-note">jibi m3ak makla ฅ^&gt;⩊&lt;^ ฅ</p>
+    </section>
+  </main>
+  <footer>Made with lots of love, just for you 💗</footer>
+  <script>
+    const button=document.querySelector('#wishButton');
+    button.addEventListener('click',()=>{
+      document.querySelector('#wishMessage').textContent='May your wish find its way to you this year. Happy birthday! 🎉';
+      button.disabled=true;
+      button.textContent='Wish sent! 💫';
+      const colors=['#f5a8b8','#ffd4b8','#d8c7f2','#ffe38b','#c2e6d3'];
+      for(let i=0;i<42;i++){
+        const bit=document.createElement('i');bit.className='confetti';bit.textContent=['✦','♥','•','✿'][Math.floor(Math.random()*4)];
+        bit.style.left=Math.random()*100+'vw';bit.style.color=colors[Math.floor(Math.random()*colors.length)];bit.style.fontSize=(10+Math.random()*18)+'px';bit.style.animationDuration=(2.5+Math.random()*2)+'s';document.body.appendChild(bit);setTimeout(()=>bit.remove(),5000);
+      }
+      document.querySelector('#wishNext').hidden=false;
+    });
+    // Each button reveals the next birthday surprise in sequence.
+    const showStep=id=>{const next=document.getElementById(id);next.hidden=false;next.scrollIntoView({behavior:'smooth',block:'start'});};
+    document.querySelector('#startButton').addEventListener('click',()=>showStep('note'));
+    document.querySelectorAll('[data-next]').forEach(btn=>btn.addEventListener('click',()=>showStep(btn.dataset.next)));
+    document.querySelector('.cake').addEventListener('click',()=>{
+      const colors=['#f5a8b8','#ffd4b8','#d8c7f2','#ffe38b'];
+      for(let i=0;i<18;i++){
+        const bit=document.createElement('i');bit.className='confetti';bit.textContent=['✦','♥','✿'][Math.floor(Math.random()*3)];
+        bit.style.left=(42+Math.random()*16)+'vw';bit.style.color=colors[Math.floor(Math.random()*colors.length)];bit.style.fontSize=(12+Math.random()*15)+'px';bit.style.animationDuration=(2+Math.random()*1.5)+'s';document.body.appendChild(bit);setTimeout(()=>bit.remove(),4000);
+      }
+    });
+    const leoButton=document.querySelector('#leoButton');
+    leoButton.addEventListener('click',()=>{
+      const gift=document.querySelector('#leoGift');
+      gift.classList.add('open');
+      leoButton.setAttribute('aria-expanded','true');
+      leoButton.textContent='💛 Leo says: Happy Meowday!';
+      gift.scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  </script>
+</body>
+</html>
